@@ -13,17 +13,17 @@ const Services = () => {
     {
       title: "Content marketing",
       description: "We turn bold ideas into powerful digital solutions that connect, engage and....",
-      icon: assets.ads_icon
+      icon: assets.marketing_icon
     },
     {
       title: "Content writing",
       description: "We turn bold ideas into powerful digital solutions that connect, engage...",
-      icon: assets.ads_icon 
+      icon: assets.content_icon 
     },
     {
       title: "Social media",
       description: "We turn bold ideas into powerful digital solutions that connect, engage...",
-      icon: assets.ads_icon
+      icon: assets.social_icon
     }
 
   ];
