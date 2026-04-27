@@ -6,6 +6,7 @@ import Services from './components/Services';
 import OurWork from './components/OurWork';
 import Teams from './components/Teams';
 import ContactUs from './components/ContactUs';
+import Footer from './components/Footer';
 
 const App = () => {
   const [theme, setTheme] = useState(localStorage.getItem("theme") ? localStorage.getItem("theme") : "light");
@@ -18,6 +19,7 @@ const App = () => {
       <OurWork />
       <Teams />
       <ContactUs />
+      <Footer theme={theme} setTheme={setTheme} />
     </div>
   )
 }
