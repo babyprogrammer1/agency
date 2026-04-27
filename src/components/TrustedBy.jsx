@@ -25,7 +25,7 @@ const TrustedBy = () => {
         className="flex items-center justify-center flex-wrap gap-10 m-4">
             {company_logos.map((logo, index) => (
                 <motion.img 
-                variant={{
+                variants={{
                     hidden: { opacity: 0, y: 10 },
                     visible: { opacity: 1, y: 0 }
                 }}
