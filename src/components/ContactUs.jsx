@@ -36,7 +36,7 @@ const ContactUs = () => {
             </div>
             <div className='sm:col-span-2'>
                 <p className='mb-2 text-sm font-medium'>Your message</p>
-                <textarea row={8} placeholder='Enter your message' className='w-full text-sm outline-none p-3 border border-gray-300 dark:border-gray-600 rounded-lg' required />
+                <textarea rows={8} placeholder='Enter your message' className='w-full text-sm outline-none p-3 border border-gray-300 dark:border-gray-600 rounded-lg' required />
             </div>
             <button type="submit" className='w-max flex gap-2 bg-primary text-white text-sm px-10 py-3 rounded-full cursor-pointer hover:scale-103 transition-all'>
               Submit <img src={assets.arrow_icon} alt="" />
