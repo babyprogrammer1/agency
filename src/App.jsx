@@ -19,7 +19,7 @@ const App = () => {
       <OurWork />
       <Teams />
       <ContactUs />
-      <Footer theme={theme} setTheme={setTheme} />
+      <Footer theme={theme} />
     </div>
   )
 }
