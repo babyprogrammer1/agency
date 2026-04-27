@@ -1,24 +1,36 @@
 import React from 'react';
 import { teamData } from '../assets/assets';
 import Title from './Title';
+import { motion } from "motion/react";
 
 const Teams = () => {
   return (
-    <div id='teams' className='px-4 sm:px-12 lg:px-24 xl:px-40 pt-30 flex flex-col items-center gap-7 text-gray-800 dark:text-white'>
+    <motion.div 
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true }}
+      id='teams' 
+      className='px-4 sm:px-12 lg:px-24 xl:px-40 pt-30 flex flex-col items-center gap-7 text-gray-800 dark:text-white'
+    >
         <Title title = "Meet our teams" desc="A passionate team of digital experts dedicated to your brand’s success." />
         <div className='grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-5'>
             {teamData.map((member, index) => (
-                <div key={index} className='flex max-sm:flex-col items-center gap-3 p-4 rounded-xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-900 shadow-xl shadow-gray-100 dark:shadow-white/5 hover:scale-103 transition-all duration-400'>
+                <motion.div
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.4, delay: index * 0.1 }}
+                    key={index} className='flex max-sm:flex-col items-center gap-3 p-4 rounded-xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-900 shadow-xl shadow-gray-100 dark:shadow-white/5 hover:scale-103 transition-all duration-400'>
                     <img src={member.image} alt={member.name} className='w-12 h-12 rounded-full' />
                     <div className="flex-1">
                         <h3 className='font-bold text-sm'>{member.name}</h3>
                         <p className='text-xs opacity-60'>{member.title}</p>
                     </div>
-                </div>
+                </motion.div>
             ))}
 
         </div>
-    </div>
+    </motion.div>
   )
 }
 
